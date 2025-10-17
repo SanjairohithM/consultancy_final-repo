@@ -9,7 +9,7 @@ export const getApiBaseUrl = (): string => {
   
   // Check if we're in production (not localhost)
   if (typeof window !== 'undefined' && window.location.hostname !== 'localhost') {
-    return 'https://newconsult-backend.onrender.com'
+    return 'https://consultancy-final-repo.onrender.com'
   }
   
   // Development fallback

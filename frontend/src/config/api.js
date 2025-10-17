@@ -4,7 +4,7 @@ const isDevelopment = process.env.NODE_ENV === 'development';
 // Development: localhost:5000, Production: Render backend domain
 const API_BASE_URL = isDevelopment 
   ? 'http://localhost:5000' 
-  : process.env.REACT_APP_API_URL || 'https://newconsult-backend.onrender.com';
+  : process.env.REACT_APP_API_URL || 'https://consultancy-final-repo.onrender.com';
 
 // Socket.IO URL (same as API for now)
 const SOCKET_URL = isDevelopment 
